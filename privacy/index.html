@@ -16,7 +16,7 @@
   <img src="../icon.png" alt="">
   <div>
     <h1>Cardea Privacy Policy</h1>
-    <p>Effective 29 September 2026 · <a href="../fi/privacy/" hreflang="fi" lang="fi">Suomeksi</a></p>
+    <p>Effective 2 October 2026 · <a href="../fi/privacy/" hreflang="fi" lang="fi">Suomeksi</a></p>
   </div>
 </header>
 
@@ -44,23 +44,25 @@
   <li>requests to open the lock, approvals, and settings such as the time lock.</li>
 </ul>
 <p>All of it is <strong>end-to-end encrypted on your iPhone before it is uploaded</strong>. Neither Apple nor I can read it.</p>
-<p>When you share a lock, the people you add can read that lock’s data and add to it. It stays in the owner’s iCloud and uses a small amount of the owner’s iCloud storage.</p>
+<p>When you share a lock, the people you add can read what their role needs, and add to it. Guests see the lock, its rules, and their own requests, codes and activity, never anyone else’s. The lock’s admins see its whole activity, kept in a second iCloud zone shared only with them through a private link. Everything stays in the owner’s iCloud and uses a small amount of the owner’s iCloud storage.</p>
 <p>When someone is removed from a shared lock, the lock gets new keys. The new key for each remaining person is left in the app’s public iCloud database, encrypted so that only that person’s iPhone can open it. It is filed under a random-looking name that doesn’t identify anyone.</p>
 <p>Apple can see technical information about this storage: the kinds and sizes of records, when they change, and which iCloud accounts take part. Apple’s handling of iCloud is covered by <a href="https://www.apple.com/legal/privacy/">Apple’s Privacy Policy</a>.</p>
+<p>Cardea never reads or shows anyone’s iCloud name or Apple ID: in Cardea, people know each other only by the names they choose in the app. iCloud does mark each record with an anonymous identifier of the account that wrote it, and when, which others in the same zone can see.</p>
 
 <h3>Location</h3>
-<p>Cardea never asks for your location unless you turn on <em>Use location</em> in its Settings → Privacy (off by default). Even then it uses location only for <strong>guests</strong>, and only on locks whose authoritative owners turned on <em>Require location</em> (off by default). A guest is told before joining such a lock, and needs <em>Use location</em> on to join. Authoritative owners’ and other members’ locations are never recorded.</p>
+<p>Cardea never asks for your location unless you turn on <em>Use location</em> or <em>Wake near the lock</em> in its Settings → Privacy (both off by default). With <em>Use location</em>, it uses location only for <strong>guests</strong>, and only on locks whose admins turned on <em>Require location</em> (off by default). A guest is told before joining such a lock, and needs <em>Use location</em> on to join. Admins’ and other members’ locations are never recorded.</p>
+<p>If you turn on <em>Wake near the lock</em> (Settings → Privacy, off by default), Cardea asks for location access “Always” and gives iOS an area around each lock whose place is set and whose key your iPhone holds, so that iOS wakes Cardea when you arrive there. Cardea never reads, records or sends where you are: iOS only tells it that you arrived near one of those locks.</p>
 <p>On such a lock, if the guest allows location while using the app, Cardea:</p>
 <ul>
   <li>records where the guest was when they asked to open or opened the lock, in the lock’s activity log;</li>
   <li>checks, on the guest’s own iPhone, whether they’re at the place an approval is limited to, before showing their code (this check isn’t recorded).</li>
 </ul>
 <p>The lock’s own place, for approvers’ maps, is set by hand in the lock’s settings. Recorded locations are visible only to the people who share that lock, and are never sent to me.</p>
-<p>The map shown when reviewing a request uses Apple Maps, which provides the map images. If you turn on <em>Show place names</em> in Cardea’s Settings (off by default), the places in the activity are looked up with Apple Maps to show street names, so those places are sent to Apple.</p>
+<p>The maps shown when reviewing a request or an approval's place use Apple Maps, which provides the map images. If you turn on <em>Show place names</em> in Cardea’s Settings (off by default), the places in the activity and in approvals are looked up with Apple Maps to show street names, so those places are sent to Apple. A lock can require this; you're told before you join it, and it stays on while you have that lock.</p>
 
-<h3>Bluetooth and local network</h3>
+<h3>Bluetooth</h3>
 <p>Cardea uses Bluetooth to talk directly to your lock box. Opening and locking never use the internet.</p>
-<p>When you add someone by holding two phones together, the phones connect directly to each other over Bluetooth or Wi-Fi, and what they send each other about the lock is end-to-end encrypted.</p>
+<p>When you add someone by holding two phones together, the phones connect directly to each other over Bluetooth, and what they send each other about the lock is end-to-end encrypted.</p>
 
 <h3>Notifications</h3>
 <p>Cardea shows notifications on your iPhone, for example when someone asks to open a lock. iCloud uses Apple’s push notification service to tell the app that something has changed. The notification text is created on your iPhone from the encrypted data.</p>
